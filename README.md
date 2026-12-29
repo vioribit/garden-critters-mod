@@ -1,9 +1,21 @@
-# Garden Critters
+# Garden Critters 🐛
+my (first ever) minecraft mod that adds small cute little garden critters which includes;
+- snails
+- caterpillars
+- grasshoppers
+- butterflies
+and more!
 
-## Setup
+| Critter | Function | Status |
+|---|---|---|
+| Snail | Hides in its shell when scared | Up next |
+| Caterpillar | Climbs walls and plants | Planned |
+| Grasshopper | Hops, and leaps away from players | Planned |
+| Butterfly | Flutters between flowers, in several colours | Planned |
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
 
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+built with
+- Minecraft Java Edition 26.4.1
+- Fabric Loader and Fabric API
+- JDK 25
+- Blockbench
