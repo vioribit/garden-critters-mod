@@ -1,4 +1,7 @@
-# Garden Critters 🐛
+# Garden Critters 🐛 
+## THIS MOD IS NOT DONE AND IS A WORK IN PROGRESS
+LICENSE /license
+
 my (first ever) minecraft mod that adds small cute little garden critters which includes;
 - snails
 - caterpillars
